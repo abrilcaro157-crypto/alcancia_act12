@@ -1,0 +1,113 @@
+body { 
+    font-family: sans-serif; 
+    background-color: #f0f2f5; 
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    padding-top: 50px;
+}
+
+.contenedor { 
+    background-color: white;
+    border: 1px solid #ccc; 
+    padding: 20px; 
+    border-radius: 8px; 
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    width: 100%;
+    max-width: 600px;
+    box-sizing: border-box;
+}
+
+h1, h2 {
+    color: #333;
+    text-align: center;
+}
+
+.saldoInicial { 
+    font-size: 24px; 
+    font-weight: bold; 
+    margin-bottom: 20px; 
+    padding: 15px;
+    background-color: #eef;
+    border-radius: 5px;
+    text-align: center;
+}
+
+.ahorrar, .retiro, .historial {
+    margin-top: 30px;
+}
+
+.denominaciones {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    justify-content: center;
+}
+
+.denominaciones button { 
+    padding: 10px 15px; 
+    font-size: 16px;
+    cursor: pointer; 
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    transition: background-color 0.3s;
+}
+
+.denominaciones button:hover {
+    background-color: #45a049;
+}
+
+.retiro {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+
+.retiro input { 
+    padding: 10px; 
+    width: 60%;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+.retiro button {
+    padding: 10px 15px;
+    background-color: #f44336;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.retiro button:hover {
+    background-color: #da190b;
+}
+
+.historial h3 { 
+    margin-bottom: 10px; 
+}
+
+ul { 
+    list-style-type: none; 
+    padding: 0; 
+}
+
+li { 
+    padding: 10px; 
+    border-bottom: 1px solid #eee; 
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.ahorro { 
+    color: green; 
+}
+
+.retiro-item { 
+    color: red; 
+}

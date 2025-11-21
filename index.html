@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/style.css">
+    <title>Document</title>
+</head>
+<body>
+    <div class="contenedor">
+        <h1>Simulador de Alcancía Digital</h1>
+        
+        <div class="saldoInicial">
+            Saldo Total: $<span id="saldoTotal">0.00</span>
+        </div>
+
+        <div class="ahorrar">
+            <h2>Ahorrar (Meter Dinero)</h2>
+            <div class="denominaciones">
+                <button onclick="agregarDinero(1)">$1</button>
+                <button onclick="agregarDinero(2)">$2</button>
+                <button onclick="agregarDinero(5)">$5</button>
+                <button onclick="agregarDinero(10)">$10</button>
+                <button onclick="agregarDinero(20)">$20</button>
+                <button onclick="agregarDinero(50)">$50</button>
+                <button onclick="agregarDinero(100)">$100</button>
+                <button onclick="agregarDinero(200)">$200</button>
+                <button onclick="agregarDinero(500)">$500</button>
+            </div>
+        </div>
+
+        <div class="retiro">
+            <h2>Retirar Dinero</h2>
+            <input type="number" id="cantidadRetiro" placeholder="Cantidad a retirar">
+            <button onclick="retirarDinero()">Retirar</button>
+        </div>
+
+        <div class="historial">
+            <h3>Detalle de Movimientos</h3>
+            <ul id="listaMovimientos"></ul>
+        </div>
+    </div>
+
+    <script src="js/miscript.js"></script>
+</body>
+</html>
